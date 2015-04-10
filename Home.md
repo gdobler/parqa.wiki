@@ -1,0 +1,20 @@
+Welcome to the PARks Quality Assessment wiki!
+
+Here the PARks Quality Assessment team will keep a running blog of progress, plots, data descriptions, ideas, questions for parks, etc.
+
+04/02/14 - Notes
+How does the socio-economic characteristics of the surrounding neighborhoods impact park quality?
+Scope:
+For a given parks quality what are the contributing factors
+ 
+04/07/15
+On the borough:
+How many features are failing?
+What features are failing?
+Spring - ICE?
+Right way to normalize quality - safety, aesthetics, etc.
+How can you assign a quality score based on features to determine how the neighborhood is doing?
+What happens if there is only one feature in the park?  How is Overall formulated?
+Rating as a function of inspection time - normalized by area and number of features.
+How do we improve inspection program?
+What is the coincidence of features - eg - litter and glass - if there is litter how often is there glass?
