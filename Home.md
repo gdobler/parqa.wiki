@@ -3,8 +3,11 @@ Welcome to the PARks Quality Assessment wiki!
 Here the PARks Quality Assessment team will keep a running blog of progress, plots, data descriptions, ideas, questions for parks, etc.
 
 04/02/14 - Notes
+
 How does the socio-economic characteristics of the surrounding neighborhoods impact park quality?
+
 Scope:
+
 For a given parks quality what are the contributing factors
  
 04/07/15
