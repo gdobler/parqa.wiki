@@ -18,3 +18,6 @@ What happens if there is only one feature in the park?  How is Overall formulate
 Rating as a function of inspection time - normalized by area and number of features.
 How do we improve inspection program?
 What is the coincidence of features - eg - litter and glass - if there is litter how often is there glass?
+
+04/14/2015
+Link to PIP-xml = https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev
