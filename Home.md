@@ -21,3 +21,5 @@ What is the coincidence of features - eg - litter and glass - if there is litter
 
 04/14/2015
 Link to PIP-xml = https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev
+
+NYU Data Services provided this link to solve the File-Geodatabase/QGis problem= http://gis.ucla.edu/working-with-file-geodatabases-gdb-using-qgis-and-gdal/
