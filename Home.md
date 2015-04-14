@@ -23,3 +23,7 @@ What is the coincidence of features - eg - litter and glass - if there is litter
 Link to PIP-xml = https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev
 
 NYU Data Services provided this link to solve the File-Geodatabase/QGis problem= http://gis.ucla.edu/working-with-file-geodatabases-gdb-using-qgis-and-gdal/
+
+SocioEconomi Factors that we think might influence park quality:
+-Demographics (Median Income, Ethnicity, Population, Education Levels)
+-Complaints from 311 might reveal information about types pf complaints and which parks gain the most.
