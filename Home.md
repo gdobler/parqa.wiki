@@ -29,5 +29,5 @@ SocioEconomi Factors that we think might influence park quality:
 -Complaints from 311 might reveal information about types pf complaints and which parks gain the most.
 
 
-
+![](C:\Users\Amanda\Pictures\2015-02-11\IMG_2049.JPG)
 
