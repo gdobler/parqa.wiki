@@ -27,3 +27,6 @@ NYU Data Services provided this link to solve the File-Geodatabase/QGis problem=
 SocioEconomi Factors that we think might influence park quality:
 -Demographics (Median Income, Ethnicity, Population, Education Levels)
 -Complaints from 311 might reveal information about types pf complaints and which parks gain the most.
+
+
+
