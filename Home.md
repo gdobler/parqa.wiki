@@ -82,3 +82,7 @@ Current snapshot of rated
 
 Natural?  How much grass, how much tree, are in each park.  Natural areas do not have a lot of features or no features to rate.  Boundaries of natural area - outdated - on open data.  Purposely not built areas. 
 
+Jackie will send files
+
+Synthetic turf is not captured in all athletic facilities
+Calculate total areas of synthetic turf - will send file
