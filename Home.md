@@ -74,3 +74,5 @@ Another data set - land cover layer as of 2010 derived from LiDAR
 
 If park is being cleaned during the inspection --> it's given an "N" so the grading is biased
 If a park is covered by snow during inspection --> it's given an "N" so the grading is biased
+
+Inventory table - USE THIS - gives richer picture of how much is in that park
