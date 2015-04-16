@@ -76,3 +76,5 @@ If park is being cleaned during the inspection --> it's given an "N" so the grad
 If a park is covered by snow during inspection --> it's given an "N" so the grading is biased
 
 Inventory table - USE THIS - gives richer picture of how much is in that park
+Inventory - provides richness
+Rated column in all sites table should have rating of 0 or -1
