@@ -65,3 +65,4 @@ Covered in snow
 Failure rates of parks as a function of income - was area taken into account? No - just rating.
 Richness of features - combination of area and richness of features (amenities) 
 
+No on how much time spent per square foot relates to park quality.
