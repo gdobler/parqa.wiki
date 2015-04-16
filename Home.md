@@ -30,3 +30,9 @@ SocioEconomi Factors that we think might influence park quality:
 
 
 ![](https://drive.google.com/open?id=0B01Ug2LUwT7TeThEcG9lcXVpUDg&authuser=0)
+
+04/16/115
+How long per square foot is the park quality score dependent.
+Time per square food of usable space
+
+Ask about park space and function park space.
