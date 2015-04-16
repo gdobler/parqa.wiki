@@ -86,3 +86,6 @@ Jackie will send files
 
 Synthetic turf is not captured in all athletic facilities
 Calculate total areas of synthetic turf - will send file
+
+Geodatabase that has land cover data
+Forever wild data
