@@ -79,3 +79,5 @@ Inventory table - USE THIS - gives richer picture of how much is in that park
 Inventory - provides richness
 Rated column in all sites table should have rating of 0 or -1 - True False - very important - where rated is true those are the only things parks is currently inspecting.  Reason not rated column - why this park is not being rated.
 Current snapshot of rated
+
+Natural?  How much grass, how much tree, are in each park
