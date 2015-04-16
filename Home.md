@@ -56,4 +56,11 @@ December 1 to April 1 - rate ice
 other times rate weeds
 
 PIP
-Calculate new quality score - If there is only 1 feature for a park how are these treated?  Parks with less featured are they treated differently?  If one feature is so unacceptable it get a US because it is so unacceptable.  US - can also be for safety hazard.  Parks with many features are not treated differently than those with small features.  Larger parks (size) have more latitude.
+Calculate new quality score - If there is only 1 feature for a park how are these treated?  Parks with less featured are they treated differently?  If one feature is so unacceptable it get a US because it is so unacceptable.  US - can also be for safety hazard.  Parks with many features are not treated differently than those with small features.  Larger parks (size) have more latitude.  
+
+Closed for construction.
+Covered in snow
+
+Failure rates of parks as a function of income - was area taken into account? No - just rating.
+Richness of features - combination of area and richness of features (amenities) 
+
