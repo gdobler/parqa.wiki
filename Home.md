@@ -30,6 +30,7 @@ SocioEconomi Factors that we think might influence park quality:
 
 
 04/16/115
+Meeting Notes\
 Internal
 Quality score that takes into account error bars
 How long per square foot is the park quality score dependent.
