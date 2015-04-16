@@ -38,9 +38,11 @@ Time per square food of usable space
 Ask about park space and function park space.
 
 External
-# of people living within radius around park R0
-# of people working within R0
+Number of people living within radius around park R0
+Number of people working within R0
 Median Income 
 Average Salary
 311 calls (noisy b/c of propensity)
 Crime data
+
+Percent of features that fail given if one fails.
