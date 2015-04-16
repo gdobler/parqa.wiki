@@ -66,3 +66,8 @@ Failure rates of parks as a function of income - was area taken into account? No
 Richness of features - combination of area and richness of features (amenities) 
 
 No on how much time spent per square foot relates to park quality.
+
+If the park is being cleaned 
+Richness of features - wooded areas
+
+Another data set - land cover layer as of 2010 derived from LiDAR
