@@ -51,6 +51,6 @@ Functional park land: what is rated by PIP - includes sidewalks
 Current as of March 2015
 Historic data - check if retired parks exists
 
-Rating Ice in the spring time?  Difference between how inspection seasons are 
+Rating Ice in the spring time?  Difference between inspection seasons and actual seasons
 December 1 to April 1 - rate ice
 other times rate weeds
