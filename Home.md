@@ -54,3 +54,6 @@ Historic data - check if retired parks exists
 Rating Ice in the spring time?  Difference between inspection seasons and actual seasons
 December 1 to April 1 - rate ice
 other times rate weeds
+
+PIP
+Calculate new quality score - If there is only 1 feature for a park how are these treated?  Parks with less featured are they treated differently?  If one feature is so unacceptable it get a US because it is so unacceptable.
