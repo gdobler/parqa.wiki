@@ -89,3 +89,17 @@ Calculate total areas of synthetic turf - will send file
 
 Geodatabase that has land cover data
 Forever wild data
+
+04/21/15
+Made changes to coincident feature failure script.
+
+If Fences were rated 50 times and litter was rated 25 times and litter failed 10 times the number of time litter failed when fence failed is 10/25.
+
+Calculating parks quality rating:
+Time, Area, Num Features Failed, Num Features Evaluated
+
+Quality = Number of Features Failed / Number of Features Evaluated 
+
+Done per park
+
+Quality of zip = (Sum (
