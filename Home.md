@@ -7,6 +7,8 @@ How does the socio-economic characteristics of the surrounding neighborhoods imp
 Scope:
 For a given parks quality what are the contributing factors
  
+
+
 04/07/15
 On the borough:
 How many features are failing?
@@ -19,6 +21,8 @@ Rating as a function of inspection time - normalized by area and number of featu
 How do we improve inspection program?
 What is the coincidence of features - eg - litter and glass - if there is litter how often is there glass?
 
+
+
 04/14/2015
 Link to PIP-xml = https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev
 
@@ -27,6 +31,7 @@ NYU Data Services provided this link to solve the File-Geodatabase/QGis problem=
 SocioEconomi Factors that we think might influence park quality:
 -Demographics (Median Income, Ethnicity, Population, Education Levels)
 -Complaints from 311 might reveal information about types pf complaints and which parks gain the most.
+
 
 
 04/16/115
@@ -89,6 +94,9 @@ Calculate total areas of synthetic turf - will send file
 
 Geodatabase that has land cover data
 Forever wild data
+
+
+
 
 04/21/15
 Made changes to coincident feature failure script.
