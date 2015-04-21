@@ -102,4 +102,4 @@ Quality = Number of Features Failed / Number of Features Evaluated
 
 Done per park
 
-Quality of zip = (Sum (
+Quality of zip = (Sum (Quality of park * Area of Park))/(Sum Area of all parks in Zip Code)
