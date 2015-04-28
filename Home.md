@@ -1,15 +1,15 @@
-Welcome to the PARks Quality Assessment wiki!
+# Welcome to the PARks Quality Assessment wiki!
 
 Here the PARks Quality Assessment team will keep a running blog of progress, plots, data descriptions, ideas, questions for parks, etc.
 
-04/02/14 - Notes
+## 04/02/14 - Notes
 How does the socio-economic characteristics of the surrounding neighborhoods impact park quality?
 Scope:
 For a given parks quality what are the contributing factors
  
 
 
-04/07/15
+## 04/07/15
 On the borough:
 How many features are failing?
 What features are failing?
@@ -23,7 +23,7 @@ What is the coincidence of features - eg - litter and glass - if there is litter
 
 
 
-04/14/2015
+## 04/14/2015
 Link to PIP-xml = https://data.cityofnewyork.us/Housing-Development/Parks-Inspections-data/t9jy-gfev
 
 NYU Data Services provided this link to solve the File-Geodatabase/QGis problem= http://gis.ucla.edu/working-with-file-geodatabases-gdb-using-qgis-and-gdal/
@@ -34,7 +34,7 @@ SocioEconomi Factors that we think might influence park quality:
 
 
 
-04/16/115
+## 04/16/15
 Meeting Notes\
 Internal
 Quality score that takes into account error bars
@@ -98,7 +98,7 @@ Forever wild data
 
 
 
-04/21/15
+## 04/21/15
 Made changes to coincident feature failure script.
 
 If Fences were rated 50 times and litter was rated 25 times and litter failed 10 times the number of time litter failed when fence failed is 10/25.
