@@ -111,3 +111,12 @@ Quality = Number of Features Failed / Number of Features Evaluated
 Done per park
 
 Quality of zip = (Sum (Quality of park * Area of Park))/(Sum Area of all parks in Zip Code)
+
+## 04/27/2015
+I did a Pull on the code and did some moderate over hauls on the data structures to get them in line with what we were both talking about.  I didn't test any of it but it's pretty clean and commented to sift through if there's any debugging needed.  I didn't move beyond the data structures but they should be ready for you to run with.
+
+Also, I put in some code.. commented out.. to test and see if you can run it.  I think it should be good but it will allow us not to iterate through the entire Sites file and instead just read entries directly from the dataframe as necessary when building the parkID dictionary. 
+
+If the above works, the code goes to 2 iterations (for loops) total.. one for the Ratings file and one for the Insepctions file.  That should speed things up. 
+
+I suggest once we get the structure parsed correctly, we can play with writing it to a file using 'Pickle'.  Super easy.  Then we just make other scripts read this file before doing analysis and it will save us from reading files into dataframes and all the work of structuring over and over again.
