@@ -130,5 +130,7 @@ The pickleFile contains a dictionary of each park and its relevant attributes. T
 Questions for Parks Department:
 
 How did they deal with breakups that have different number inspections per year. 
+
 B-18 Zone?Playgrounds? How did they choose which feature to evaluate? How did the number of features change along seasons?
+
 Q012 - zone4/zone3 ?
