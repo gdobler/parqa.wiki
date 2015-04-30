@@ -120,3 +120,12 @@ Also, I put in some code.. commented out.. to test and see if you can run it.  I
 If the above works, the code goes to 2 iterations (for loops) total.. one for the Ratings file and one for the Insepctions file.  That should speed things up. 
 
 I suggest once we get the structure parsed correctly, we can play with writing it to a file using 'Pickle'.  Super easy.  Then we just make other scripts read this file before doing analysis and it will save us from reading files into dataframes and all the work of structuring over and over again.
+
+
+##04/30/2015
+The Rating file spits out a pickle file.
+The pickleFile contains a dictionary of each park and its relevant attributes. This can be used as the "master database"
+Questions for Parks Department:
+How did they deal with breakups that have different number inspections per year. 
+B-18 Zone?Playgrounds? How did they choose which feature to evaluate? How did the number of features change along seasons?
+Q012 - zone4/zone3 ?
