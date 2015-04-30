@@ -134,3 +134,5 @@ How did they deal with breakups that have different number inspections per year.
 B-018 Zone?Playgrounds? How did they choose which feature to evaluate? How did the number of features change along seasons?
 
 Q012 - zone4/zone3 ?
+Answer: Recently starting 2013 (2014 fiscal street)Each zone should be inspected twice a year.
+Before that; they parks were only guaranteed to be inspected once.
