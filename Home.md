@@ -136,3 +136,7 @@ B-018 Zone?Playgrounds? How did they choose which feature to evaluate? How did t
 Q012 - zone4/zone3 ?
 Answer: Recently starting 2013 (2014 fiscal street)Each zone should be inspected twice a year.
 Before that; they parks were only guaranteed to be inspected once.
+
+##05/06/2015
+
+Created new script/plots for calculating the Coincidence of Failure of Features minus the 'noise' of the typical failure rate of the feature regardless of the coincidence.  
